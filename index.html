@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darshan | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <div class="container nav-flex">
+        <div class="logo">Darshan<span>.dev</span></div>
+        <div class="links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Certificates</a>
+            <a href="#admin" class="admin-link">Add New</a>
+        </div>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="container">
+        <h1>Building a <span class="highlight">Future</span> Through Skills.</h1>
+        <p>I am a dedicated developer focused on practical certifications and high-impact projects.</p>
+        <a href="#portfolio" class="btn-primary">View My Badges</a>
+    </div>
+</header>
+
+<main class="container">
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="glass-card">
+            <p>I believe that skills speak louder than grades. Over the past few months, I have shifted my focus entirely toward technical mastery. I am currently building a portfolio of industry-recognized certifications to prove my expertise in software development and problem-solving.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title">My Toolbox</h2>
+        <div class="skills-grid">
+            <div class="skill-item">HTML5</div>
+            <div class="skill-item">CSS3</div>
+            <div class="skill-item">JavaScript</div>
+            <div class="skill-item">Git & GitHub</div>
+            <div class="skill-item">Responsive Design</div>
+            <div class="skill-item">Web APIs</div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <h2 class="section-title">Certifications & Badges</h2>
+        <div id="certList" class="cert-grid">
+            </div>
+    </section>
+
+<section id="admin" class="section admin-zone">
+        <button class="admin-toggle-btn" onclick="toggleAdminForm()">
+            <h2 class="section-title" style="margin-bottom: 0; border: none;">Add New Achievement</h2>
+        </button>
+
+        <div id="adminFormContent" class="admin-content">
+            <div class="form-container">
+                <div class="input-group">
+                    <input type="text" id="certName" placeholder="Name of Certificate">
+                    <input type="text" id="certDesc" placeholder="What did you learn? (Briefly)">
+                </div>
+                <div class="file-group">
+                    <div class="file-box">
+                        <label>Badge Image</label>
+                        <input type="file" id="certImage" accept="image/*">
+                    </div>
+                    <div class="file-box">
+                        <label>Certificate (PDF)</label>
+                        <input type="file" id="certFile" accept="application/pdf">
+                    </div>
+                </div>
+                <button onclick="addCert()" class="btn-submit">Update Portfolio</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2024 Darshan.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
